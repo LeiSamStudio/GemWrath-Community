@@ -1,0 +1,27 @@
+name: Proponer una idea / Suggest a feature
+description: Comparte una mejora / Share an improvement
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Este reporte es público. / This report is public. [Soporte privado / Private support](https://leisamstudio.com/gemwrath/support/)"
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Modo / Mode
+      options: ["Campaña / Campaign","Duelo normal / Casual duel","Clasificatoria / Ranked","Práctica / Practice","Menú / Menu","Otro / Other"]
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: "¿Qué te gustaría mejorar? / What would you like to improve?"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: "¿Cómo lo cambiarías? / What would you change?"
+    validations:
+      required: true

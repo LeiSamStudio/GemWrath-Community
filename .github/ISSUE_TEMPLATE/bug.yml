@@ -1,0 +1,51 @@
+name: Reportar un error / Report a bug
+description: Describe un problema del juego / Describe a gameplay issue
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Este reporte es público. / This report is public. [Soporte privado / Private support](https://leisamstudio.com/gemwrath/support/)"
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Modo / Mode
+      options: ["Campaña / Campaign","Duelo normal / Casual duel","Clasificatoria / Ranked","Práctica / Practice","Menú / Menu","Otro / Other"]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Versión del juego / Game version"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: "Dispositivo y sistema operativo / Device and OS"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Pasos para reproducirlo / Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Qué esperabas / Expected result"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Qué ocurrió / Actual result"
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: "Captura o video sin datos personales / Screenshot or video with private details removed"
+    validations:
+      required: false
